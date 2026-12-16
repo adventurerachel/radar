@@ -218,7 +218,7 @@ def fetch_prices() -> list[dict[str, Any]]:
     """
 
     response = client.responses.create(
-        model="gpt-5-mini",
+        model="gpt-6.1-terra",
         tools=[
             {
                 "type": "web_search"
